@@ -2,73 +2,47 @@
   <img src="assets/banner.gif" alt="M.S. Shyam Sunder — machine learning for weather, climate and wildfire (rotating Earth centred on India)" width="100%"/>
 </p>
 
-<p align="center">
-  <a href="https://murushyam.github.io/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=14B8A6&center=true&vCenter=true&width=640&height=40&lines=PhD+candidate+%C2%B7+Earth+%26+Atmospheric+Sciences+%40+NIT+Rourkela;Interpretable+climate+emulators;Wildfire+%26+carbon+fluxes+from+space;3D+wildfire%E2%80%93flux+explorer+%C2%B7+live+demo;GNNs+%C2%B7+Transformers+%C2%B7+Quantum+ML" alt="Typing SVG"/>
-  </a>
-</p>
+# M. S. Shyam Sunder
 
-<p align="center">
-  <a href="https://murushyam.github.io/"><img src="https://img.shields.io/badge/Website-murushyam.github.io-0b1a2e?style=flat-square&logo=githubpages&logoColor=white" alt="Website"/></a>
-  <a href="https://scholar.google.com/citations?user=O2puAlYAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-citations-14b8a6?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
-  <a href="https://orcid.org/0000-0002-9964-6199"><img src="https://img.shields.io/badge/ORCID-0000--0002--9964--6199-a6ce39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"/></a>
-  <a href="https://www.linkedin.com/in/ms-shyam-sunder-797423a9/"><img src="https://img.shields.io/badge/LinkedIn-ms--shyam--sunder-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-</p>
+**Shyam Sunder Murugesan Sellammal** · PhD candidate, Earth & Atmospheric Sciences, [NIT Rourkela](https://www.nitrkl.ac.in/)
 
-<img src="assets/divider.svg" alt="" width="100%"/>
+**Open to postdoc positions from March 2027.**
 
-## 🌍 About
+[Website](https://murushyam.github.io/) · [CV](https://murushyam.github.io/cv/MS_Shyam_Sunder_CV.pdf) · [Google Scholar](https://scholar.google.com/citations?user=O2puAlYAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-9964-6199) · [LinkedIn](https://www.linkedin.com/in/ms-shyam-sunder-797423a9/) · [Email](mailto:murushyam@gmail.com)
 
-PhD candidate, Earth & Atmospheric Sciences, [NIT Rourkela](https://www.nitrkl.ac.in/) (defence expected December 2026).
+## About
 
-**Focus:** machine learning for weather, climate, and wildfire; atmosphere–biosphere fluxes; remote sensing; graph neural networks and transformers; quantum machine learning.
+I develop forecasting and Earth observation methods for wildfire, fire weather and air quality, combining satellite remote sensing with domain-constrained, uncertainty-calibrated and quantum-classical machine learning. My doctoral thesis, submitted in August 2026, examines atmosphere–biosphere interactions during wildfires in heterogeneous forests. My defence is expected around the first week of February 2027.
 
-<p align="center">
-  <a href="https://github.com/murushyam/climate-kernel-emulator"><img src="assets/climate-stripes.gif" alt="Animated warming stripes and global temperature anomaly, 1880–2025, from NASA GISTEMP v4" width="49%"/></a>
-  <a href="https://murushyam.github.io/wildfire-flux-explorer/"><img src="assets/wildfire-flux-explorer.gif" alt="Screen recording of Wildfire Flux Explorer: Similipal during-fire view with forest strata being dissected" width="49%"/></a>
-</p>
-<p align="center">
-  <sub><b>Left:</b> global temperature anomaly 1880–2025 (NASA GISTEMP v4, vs 1951–1980) · <b>Right:</b> <a href="https://murushyam.github.io/wildfire-flux-explorer/">Wildfire Flux Explorer</a>, real screen recording (values in the app are labelled EXAMPLE)</sub>
-</p>
+I contribute to the **Quantum for Wildfires** collaboration, run with Christopher Coleman at the University of British Columbia within the IBM Quantum Sustainability Quantum Working Group.
 
-<img src="assets/divider.svg" alt="" width="100%"/>
+## Current research
 
-## 🔥 Featured projects
+| Project | What it does | Status |
+|---|---|---|
+| **[ACID-FTS](https://github.com/murushyam/acid-fts)** | Adaptive Causal-Informed and Domain-Constrained Fuzzy Time Series: multi-horizon fire-danger forecasting with causal meta-learners, adaptive model fusion and conformal prediction intervals | Submitted |
+| **QACD** ([related Qiskit code](https://github.com/murushyam/qcnn_change_detection)) | Hybrid quantum-classical detection of burned areas from multi-temporal satellite imagery, co-authored with Cagin Bera Bay and others | Submitted |
+| **Phys-TE-RydQRC-NOAA** | Neutral-atom quantum reservoir computing in Julia and Bloqade.jl, forecasting energy release component (ERC), vapour pressure deficit (VPD) and 10 m wind speed (U10) across California | Research project |
+| **Similipal wind-speed prediction** | Hybrid machine learning, deep learning and generative models for spatio-temporal wind-speed prediction over Similipal Biosphere Reserve | Submitted |
 
-| Repository | Description |
-|---|---|
-| [climate-kernel-emulator](https://github.com/murushyam/climate-kernel-emulator) | Interpretable nonlocal-kernel climate emulator following the ClimateBench protocol |
-| [wildfire-flux-explorer](https://github.com/murushyam/wildfire-flux-explorer) | Hand-gesture, touch and voice-controlled 3D explorer of wildfire impacts on atmosphere–biosphere fluxes over Indian forests (web + Android; [live demo](https://murushyam.github.io/wildfire-flux-explorer/)) |
-| [acid-fts](https://github.com/murushyam/acid-fts) | Causal-informed fuzzy time series for fire-weather forecasting |
-| [india-forest-soc-fire](https://github.com/murushyam/india-forest-soc-fire) | Soil organic carbon and wildfire in Indian forests (pre-release) |
-| [IFM_Forecasting_Herault](https://github.com/murushyam/IFM_Forecasting_Herault) | Fire Weather Index (FWI) forecasting |
-| [qcnn_change_detection](https://github.com/murushyam/qcnn_change_detection) | Quantum CNN for burned-area change detection (fork; contributed / adapted) |
-| [kernel-fire-precursors](https://github.com/murushyam/kernel-fire-precursors) | Kernel methods (MMD tests, distribution regression) for meteorological precursors of wildfire, with a blocked-CV quantum-vs-classical kernel benchmark (in development) |
+## Selected publications
 
-### 🧪 Research in progress
+- Sunder, M. S. Shyam, et al. (2025). [Impacts of wildfire over land and atmosphere in Similipal Biosphere Reserve, Odisha, India](https://doi.org/10.1016/j.pce.2025.104177). *Physics and Chemistry of the Earth*.
+- Sunder, M. S. Shyam, et al. (2025). [From flames to recovery: ecosystem resilience in Uttarakhand's 2022 forest fires](https://doi.org/10.54302/mausam.v76i4.7086). *Mausam*.
+- Sunder, M. S. Shyam, et al. (2023). [Unveiling the transparency of prediction models for spatial PM2.5 over Singapore](https://doi.org/10.3390/ai4040040). *AI*.
 
-| Repository | Description |
-|---|---|
-| [biomass-burning-hygroscopicity-india](https://github.com/murushyam/biomass-burning-hygroscopicity-india) | Proposal + code scaffold: does biomass-burning aerosol hygroscopicity over India change with altitude? CALIOP and ERA5, 2006–2023, and CCN implications |
-| [heatwave-warm-layer-depth](https://github.com/murushyam/heatwave-warm-layer-depth) | Proposal: how deep heatwaves reach — warm-layer depth timing, heat-dome control, and a physics-constrained spatial-attention model for 1 km reconstruction |
+## Open-source tools
 
-<img src="assets/divider.svg" alt="" width="100%"/>
+- **[Climate kernel emulator](https://github.com/murushyam/climate-kernel-emulator)**: nonlocal-kernel emulator of the global climate response, following the ClimateBench protocol.
+- **[Wildfire Flux Explorer](https://github.com/murushyam/wildfire-flux-explorer)**: interactive 3D visualization of wildfire impacts on atmosphere–biosphere fluxes ([live demo](https://murushyam.github.io/wildfire-flux-explorer/), uses example data).
+- **[Kernel fire precursors](https://github.com/murushyam/kernel-fire-precursors)** (in development): distribution-level tests and quantum-versus-classical kernel benchmarks for meteorological precursors of wildfire.
+- **[India forest soil carbon and fire](https://github.com/murushyam/india-forest-soc-fire)** (pre-release): soil organic carbon mapping linked to wildfire in Indian forests.
 
-## 🛰️ Tools & data
+## Data and tools
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,js&theme=dark" alt="Python, PyTorch, JavaScript"/>
-</p>
+- **Data:** MODIS, Sentinel-1, Sentinel-2, Landsat-8, VIIRS, TROPOMI, ERA5; GEDI aboveground biomass (Google Earth Engine product)
+- **Machine learning:** Python, PyTorch, TensorFlow, scikit-learn, conformal prediction, SHAP, LIME
+- **Quantum computing:** Qiskit, PennyLane, Classiq, Julia / Bloqade.jl
+- **Geospatial:** Google Earth Engine, xarray, GDAL, QGIS, SNAP, HYSPLIT, PostGIS
 
-Python · PyTorch · PyTorch Geometric · Xarray · GDAL · ERA5 · MODIS · Sentinel-2 · WRF-Chem · Qiskit
-
-<img src="assets/divider.svg" alt="" width="100%"/>
-
-## 🔗 Links
-
-- Website: [murushyam.github.io](https://murushyam.github.io/)
-- Google Scholar: [citations](https://scholar.google.com/citations?user=O2puAlYAAAAJ&hl=en)
-- ORCID: [0000-0002-9964-6199](https://orcid.org/0000-0002-9964-6199)
-- LinkedIn: [ms-shyam-sunder](https://www.linkedin.com/in/ms-shyam-sunder-797423a9/)
-
-<sub>Banner Earth imagery: NASA Visible Earth (Blue Marble) via Wikimedia Commons. Temperature data: NASA GISTEMP v4. Animations are generated by the scripts in <code>scripts/</code>.</sub>
+<sub>Banner Earth imagery: NASA Visible Earth (Blue Marble) via Wikimedia Commons. The banner is generated by the scripts in <code>scripts/</code>.</sub>
